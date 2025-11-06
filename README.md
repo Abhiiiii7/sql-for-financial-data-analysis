@@ -13,10 +13,6 @@ Design SQL queries to generate accurate and timely financial reports including P
 
 [<img src="./image/azure-logo.jpg" alt="python-logo" width="170"/>](https://azure.microsoft.com/en-us/products/data-studio/) &nbsp;
 
-## Project Result
-
-[Click here to get full code](https://github.com/nickenshidqia/SQL-for-Financial-Data-Analysis/blob/aac2494bee476ff11244a182a6accfbc82a9c8d/SQLQuery_finance.sql)
-
 ### A. Profit & Loss Statement
 
 **Create pivot table report of profit and loss for 2018,2019,2020**  
